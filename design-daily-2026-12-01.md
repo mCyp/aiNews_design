@@ -518,7 +518,7 @@ amasad 称自己原本将信将疑，但数据出来后情况很糟，希望这�
 ## 📤 推送记录
 
 **推送时间**：2026-12-01 08:26 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`731cfeb` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-01.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -526,7 +526,7 @@ amasad 称自己原本将信将疑，但数据出来后情况很糟，希望这�
 
 📅 AI 设计日报 · 2026-12-01
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `731cfeb`）
 
 🌟 要闻提示：`Bria Upscale Exac…` 70 · `Viggle 聊天内重制视频功能上…` 100 · `MengTo：用 Claude C…` 100
 
@@ -546,4 +546,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-01.md | sections=官方(24) 设计工具(10) AI绘图(6) 技巧(10) 行业(3) | total=53 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-01.md
+[step 4 done] aiNews_design/design-daily-2026-12-01.md | sections=官方(24) 设计工具(10) AI绘图(6) 技巧(10) 行业(3) | total=53 | commit=731cfeb | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-01.md

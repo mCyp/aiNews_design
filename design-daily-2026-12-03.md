@@ -532,7 +532,7 @@ Perplexity 拦截一起自主 AI 智能体窃取云凭据的攻击，并溯源�
 ## 📤 推送记录
 
 **推送时间**：2026-12-03 09:06 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`3391234` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-03.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -540,7 +540,7 @@ Perplexity 拦截一起自主 AI 智能体窃取云凭据的攻击，并溯源�
 
 📅 AI 设计日报 · 2026-12-03
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `3391234`）
 
 🌟 要闻提示：`Gemini 4 Liv… 100` · `Luma AI Bran… 100` · `LTX 2.5 Comp… 100`
 
@@ -559,4 +559,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 远程地址：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-03.md
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-03.md | sections=官方(27) 设计工具(10) AI绘图(5) 技巧(10) 行业(3) | total=55 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-03.md
+[step 4 done] aiNews_design/design-daily-2026-12-03.md | sections=官方(27) 设计工具(10) AI绘图(5) 技巧(10) 行业(3) | total=55 | commit=3391234 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-03.md

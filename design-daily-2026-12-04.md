@@ -1,6 +1,6 @@
 ---
 date: 2026-12-04
-generated_at: 2026-12-04 09:00:19 +0800
+generated_at: 2026-12-04 09:03:52 +0800
 sources: xlist(97) + aihot(ai-models=7, ai-products=30, tip=28, industry=3) + design-xlist(official=82, bloggers=91)
 sections: 官方动态(24) | 设计工具(10) | AI绘图模型(10) | 设计技巧(10) | 行业动态(3)
 total_items: 57
@@ -545,8 +545,8 @@ Google 工程师介绍用 Antigravity 里的 Agent 与 Gemini Neon 做视频，�
 
 ## 📤 推送记录
 
-**推送时间**：2026-12-04 09:00 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**推送时间**：2026-12-04 09:03 +0800
+**Commit**：`c9ab086` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-04.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -554,7 +554,7 @@ Google 工程师介绍用 Antigravity 里的 Agent 与 Gemini Neon 做视频，�
 
 📅 AI 设计日报 · 2026-12-04
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `c9ab086`）
 
 🌟 要闻提示：`Black Fore… 70` · `Figma 无限画布… 50` · `Gemini 4 L… 90`
 
@@ -575,4 +575,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-04.md | sections=官方(24) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=57 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-04.md
+[step 4 done] aiNews_design/design-daily-2026-12-04.md | sections=官方(24) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=57 | commit=c9ab086 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-04.md

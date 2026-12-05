@@ -569,7 +569,7 @@ SitRep 管理发布看板，把发布节奏从每月约 3 次提升到每天发�
 ## 📤 推送记录
 
 **推送时间**：2026-12-05 08:45 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`1e65679` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-05.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -577,7 +577,7 @@ SitRep 管理发布看板，把发布节奏从每月约 3 次提升到每天发�
 
 📅 AI 设计日报 · 2026-12-05
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `1e65679`）
 
 🌟 要闻提示：`Recraft 实测… 70` · `Comfy Agen… 50` · `Google AI … 90`
 
@@ -597,4 +597,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-05.md | sections=官方(27) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=60 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-05.md
+[step 4 done] aiNews_design/design-daily-2026-12-05.md | sections=官方(27) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=60 | commit=1e65679 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-05.md

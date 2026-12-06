@@ -433,7 +433,7 @@ Replit CTO 回应 NSA 等机构 12 月 2 日警示：AI 实验室的发现可能
 ## 📤 推送记录
 
 **推送时间**：2026-12-06 08:50 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`0cb2205` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-06.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -441,7 +441,7 @@ Replit CTO 回应 NSA 等机构 12 月 2 日警示：AI 实验室的发现可能
 
 📅 AI 设计日报 · 2026-12-06
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `0cb2205`）
 
 🌟 要闻提示：`Qwen4-35B-A3B Apache 2.0 开源 90` · `Figma 画布进入 ChatGPT 100` · `Claude Code Mods 热加载自定义界面 100`
 

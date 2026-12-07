@@ -366,14 +366,32 @@ Hugging Face CEO 转发了自己在 CBS《Face the Nation》接受 Margaret Bren
 ## 📤 推送记录
 
 **推送时间**：2026-12-07 08:48 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
-**远程地址**：{FILE_URL}
+**Commit**：`9883ab9` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-07.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
 ### 推送内容
 
-{FEISHU_BRIEF}
+📅 AI 设计日报 · 2026-12-07
+
+Push 状态：✅ 已提交并推送到 origin/main（commit `9883ab9`）
+
+🌟 要闻提示：`中国电信开源 Xing4.1-Preview 70` · `Anthropic 演示：Claude 100` · `extract-taste 技能 100`
+
+今日五大版块核心点：
+
+🏛 官方动态 top 3：`OpenCode 上线 SubQ Savant 90 [👍 3275 / 🔁 98 / 💬 189]` · `MiniMax 发布 Finance Last 80 [👍 0 / 🔁 17 / 💬 0]` · `Sam Altman：ChatGPT Plus 50 [👍 14884 / 🔁 450 / 💬 1445]`
+
+🛠 设计工具 top 3：`Anthropic 演示：Claude 100` · `AI 设计工具指南：按能力分组的实操参考 100` · `Meshy Agent 桌面应用发布 100`
+
+🎨 AI 绘图模型 top 3：`Astra 6.2 做出可种田捕鱼打猎的温馨村庄模… 100` · `四位创作者用 Fable 5.2 与 fal 100` · `MengTo 用 Astra 6.2 xHigh 100`
+
+💡 设计技巧 top 3：`extract-taste 技能 100` · `Claude 聊天内交互式可视化的用法 100` · `实测 LibTV 桌面端：Agent 操控本机完成 100`
+
+🌐 行业动态 top 3：`研究：Claude Opus 5.5 在 5` · `NSA 拟大范围限制 AI 密码学研究 5` · `Hugging Face CEO Clément 5`
+
+远程地址：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-07.md
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-07.md | sections=官方(4) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=37 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url={FILE_URL}
+[step 4 done] aiNews_design/design-daily-2026-12-07.md | sections=官方(4) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=37 | commit=9883ab9 | head=PENDING | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-07.md

@@ -586,7 +586,7 @@ Ed Zitron 基于 NVIDIA 提交的 12b-25 延迟申报文件，分析其 10-Q 延
 ## 📤 推送记录
 
 **推送时间**：2026-12-09 08:45 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`0e69499` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-09.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -594,7 +594,7 @@ Ed Zitron 基于 NVIDIA 提交的 12b-25 延迟申报文件，分析其 10-Q 延
 
 📅 AI 设计日报 · 2026-12-09
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `PLACEHOLDER_HASH`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `0e69499`）
 
 🌟 要闻提示：`Nano Banana 3 支持角色一致性 100` · `Figma 官方：Nano Banana 3 90` · `Gemini 上线艺术家风格包 100`
 
@@ -614,4 +614,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `PLACEHOLDER_HASH`�
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-09.md | sections=官方(35) 设计工具(10) AI绘图(3) 技巧(10) 行业(3) | total=61 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-09.md
+[step 4 done] aiNews_design/design-daily-2026-12-09.md | sections=官方(35) 设计工具(10) AI绘图(3) 技巧(10) 行业(3) | total=61 | commit=0e69499 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-09.md

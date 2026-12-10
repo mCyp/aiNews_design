@@ -778,7 +778,7 @@ Vercel 基于 2025 年 12 月至 2026 年 11 月付费团队流量数据，发�
 ## 📤 推送记录
 
 **推送时间**：2026-12-10 09:37 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`93a5cf8` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-10.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -786,7 +786,7 @@ Vercel 基于 2025 年 12 月至 2026 年 11 月付费团队流量数据，发�
 
 📅 AI 设计日报 · 2026-12-10
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `93a5cf8`）
 
 🌟 要闻提示：`Midjourney 发布 V9 图像模型，新增 90` · `Muse Ember 1.1 上线 Grok 70` · `实测 Nano Banana 3 70`
 
@@ -806,4 +806,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-10.md | sections=官方(52) 设计工具(10) AI绘图(8) 技巧(10) 行业(3) | total=83 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-10.md
+[step 4 done] aiNews_design/design-daily-2026-12-10.md | sections=官方(52) 设计工具(10) AI绘图(8) 技巧(10) 行业(3) | total=83 | commit=93a5cf8 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-10.md

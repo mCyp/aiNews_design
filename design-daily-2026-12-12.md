@@ -718,14 +718,14 @@ Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的�
 ## 📤 推送记录
 
 **推送时间**：2026-12-12 08:53 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`06c1a6c` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-12.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
 ### 推送内容
 
 📅 AI 设计日报 · 2026-12-12
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `06c1a6c`）
 🌟 要闻提示：`OpenAI 发布旗舰模型 GPT-6.3 Astra… 100` · `Google 本周公告：Nano Banana 3… 60` · `OpenRouter 演示：Gemini 4 Neon +… 100`
 
 今日五大版块核心点：
@@ -739,4 +739,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-12.md | sections=官方(44) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=77 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-12.md
+[step 4 done] aiNews_design/design-daily-2026-12-12.md | sections=官方(44) 设计工具(10) AI绘图(10) 技巧(10) 行业(3) | total=77 | commit=06c1a6c | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-12.md

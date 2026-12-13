@@ -378,7 +378,7 @@ PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器�
 ## 📤 推送记录
 
 **推送时间**：2026-12-13 08:52 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`e44c3fc` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-13.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -386,7 +386,7 @@ PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器�
 
 📅 AI 设计日报 · 2026-12-13
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `e44c3fc`）
 
 🌟 要闻提示：`OpenAI 发布 GPT-6.3 Astra… 70` · `Claude SDK 内置浏览器工具集… 70` · `Google 为 AI 时代重做图标体系… 100`
 
@@ -402,4 +402,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-13.md | sections=官方动态(12) 设计工具(10) AI绘图模型(4) 设计技巧(10) 行业动态(2) | total=38 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-13.md
+[step 4 done] aiNews_design/design-daily-2026-12-13.md | sections=官方动态(12) 设计工具(10) AI绘图模型(4) 设计技巧(10) 行业动态(2) | total=38 | commit=e44c3fc | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-13.md

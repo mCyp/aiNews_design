@@ -454,7 +454,7 @@ Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用随�
 ## 📤 推送记录
 
 **推送时间**：2026-12-14 08:49 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`1b670d4` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-14.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -462,7 +462,7 @@ Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用随�
 
 📅 AI 设计日报 · 2026-12-14
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `1b670d4`）
 
 🌟 要闻提示：`Nano Banana 3 / GPT Image 2.6 /… 90` · `MiniMax M Plan 上线… 90` · `Perplexity 从 645 帧画面重建房屋 3D 高斯泼溅模型 90`
 
@@ -478,4 +478,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-14.md | sections=官方动态(18) 设计工具(10) AI绘图模型(5) 设计技巧(10) 行业动态(3) | total=46 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-14.md
+[step 4 done] aiNews_design/design-daily-2026-12-14.md | sections=官方动态(18) 设计工具(10) AI绘图模型(5) 设计技巧(10) 行业动态(3) | total=46 | commit=1b670d4 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-14.md

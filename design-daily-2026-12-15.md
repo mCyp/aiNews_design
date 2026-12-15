@@ -729,7 +729,7 @@ Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音�
 ## 📤 推送记录
 
 **推送时间**：2026-12-15 08:49 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`446b383` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-15.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -737,7 +737,7 @@ Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音�
 
 📅 AI 设计日报 · 2026-12-15
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `446b383`）
 
 🌟 要闻提示：`可灵 Kling 4.5 单次生成 45 秒视频 90` · `OpenAI 在 ChatGPT 桌面版推出 Skydive 50` · `Figma Make 上线 GPT-6.3 100`
 
@@ -753,4 +753,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-15.md | sections=官方动态(50) 设计工具(10) AI绘图模型(4) 设计技巧(10) 行业动态(3) | total=77 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-15.md
+[step 4 done] aiNews_design/design-daily-2026-12-15.md | sections=官方动态(50) 设计工具(10) AI绘图模型(4) 设计技巧(10) 行业动态(3) | total=77 | commit=446b383 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-15.md

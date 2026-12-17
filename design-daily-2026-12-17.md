@@ -653,7 +653,7 @@ Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景：部
 ## 📤 推送记录
 
 **推送时间**：2026-12-17 08:51 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`f12cef7` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-17.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -661,7 +661,7 @@ Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景：部
 
 📅 AI 设计日报 · 2026-12-17
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `f12cef7`）
 
 🌟 要闻提示：`Meta 发布 Muse Video 2 与 Image 2 100` · `Gemini 上线 Live 1、Duplex 1 100` · `Figma 设计系统规范支持 MCP 增删改 100`
 
@@ -677,4 +677,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-17.md | sections=官方动态(40) 设计工具(10) AI绘图模型(6) 设计技巧(10) 行业动态(3) | total=69 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-17.md
+[step 4 done] aiNews_design/design-daily-2026-12-17.md | sections=官方动态(40) 设计工具(10) AI绘图模型(6) 设计技巧(10) 行业动态(3) | total=69 | commit=f12cef7 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-17.md

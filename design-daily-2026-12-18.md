@@ -547,7 +547,7 @@ Arm 宣布与 Anthropic 及 HHMI Janelia Research Campus 合作，把 Model Hard
 ## 📤 推送记录
 
 **推送时间**：2026-12-18 08:57 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`b25d0ee` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-18.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -555,7 +555,7 @@ Arm 宣布与 Anthropic 及 HHMI Janelia Research Campus 合作，把 Model Hard
 
 📅 AI 设计日报 · 2026-12-18
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `b25d0ee`）
 
 🌟 要闻提示：`Meta 开放 Muse Realtime Voice 语音模型 100` · `fal 上线 Meshy T3 Preview 3D 生成 50` · `Thinking Machines 模型自主调工具 100`
 
@@ -571,4 +571,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-18.md | sections=官方动态(25) 设计工具(10) AI绘图模型(10) 设计技巧(10) 行业动态(3) | total=58 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-18.md
+[step 4 done] aiNews_design/design-daily-2026-12-18.md | sections=官方动态(25) 设计工具(10) AI绘图模型(10) 设计技巧(10) 行业动态(3) | total=58 | commit=b25d0ee | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-18.md

@@ -397,15 +397,15 @@ Anthropic 宣布从下一个 Opus 模型起，屏蔽所有涉及预训练数据�
 ## 📤 推送记录
 
 **推送时间**：2026-12-20 08:51 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
-**远程地址**：{FILE_URL}
+**Commit**：`e799611` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-20.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
 ### 推送内容
 
 📅 AI 设计日报 · 2026-12-20
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `e799611`）
 
 🌟 要闻提示：`Seedance 2.6 在 CapCut 里实测 70` · `Figma 接入 AI agent 生成界面 100` · `AI 界面设计模式库收录 100+ 模式 70`
 
@@ -417,8 +417,8 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 💡 设计技巧 top 3：`Astra 6.3 七天做出等距 ARPG 100` · `AI 界面设计模式库收录 100+ 模式 70` · `MoE 详解：Ergo 每 token 只用 55B 50`
 🌐 行业动态 top 3：`《新闻周刊》起诉 OpenAI 侵权 5` · `Anthropic 收紧 Claude 训练研究 5` · `DeepMind 研究员南达辞职 5`
 
-远程地址：{FILE_URL}
+远程地址：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-20.md
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-20.md | sections=官方动态(10) 设计工具(10) AI绘图模型(7) 设计技巧(10) 行业动态(3) | total=40 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url={FILE_URL}
+[step 4 done] aiNews_design/design-daily-2026-12-20.md | sections=官方动态(10) 设计工具(10) AI绘图模型(7) 设计技巧(10) 行业动态(3) | total=40 | commit=e799611 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-20.md

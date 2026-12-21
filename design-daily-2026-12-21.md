@@ -265,4 +265,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `fc1cf84`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-21.md | sections=官方动态(4) 设计工具(10) AI绘图模型(0) 设计技巧(5) 行业动态(3) | total=22 | commit=fc1cf84 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-21.md
+[step 4 done] aiNews_design/design-daily-2026-12-21.md | sections=官方动态(4) 设计工具(10) AI绘图模型(0) 设计技巧(5) 行业动态(3) | total=22 | commit=fc1cf84 | head=bbc3fe7 | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-21.md

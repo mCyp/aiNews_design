@@ -241,7 +241,7 @@ Greg Brockman 讲了一次 ChatGPT 帮上忙的经历：母亲靠 ChatGPT 坚持
 ## 📤 推送记录
 
 **推送时间**：2026-12-21 09:01 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`fc1cf84` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-21.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -249,7 +249,7 @@ Greg Brockman 讲了一次 ChatGPT 帮上忙的经历：母亲靠 ChatGPT 坚持
 
 📅 AI 设计日报 · 2026-12-21
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `fc1cf84`）
 
 🌟 要闻提示：`Claude 可依品牌素材构建设计系统 100` · `PixVerse V7 单次生成 60 秒圣诞短片 50` · `只用语音做设计：VIDE code tool 50`
 
@@ -265,4 +265,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-21.md | sections=官方动态(4) 设计工具(10) AI绘图模型(0) 设计技巧(5) 行业动态(3) | total=22 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-21.md
+[step 4 done] aiNews_design/design-daily-2026-12-21.md | sections=官方动态(4) 设计工具(10) AI绘图模型(0) 设计技巧(5) 行业动态(3) | total=22 | commit=fc1cf84 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-21.md

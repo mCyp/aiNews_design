@@ -536,7 +536,7 @@ Similarweb 数据显示 ChatGPT 广告主数量从 3 月底的 602 家涨到 11 
 ## 📤 推送记录
 
 **推送时间**：2026-12-22 08:52 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`f009746` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-22.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -544,7 +544,7 @@ Similarweb 数据显示 ChatGPT 广告主数量从 3 月底的 602 家涨到 11 
 
 📅 AI 设计日报 · 2026-12-22
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `f009746`）
 
 🌟 要闻提示：`Claude 3D Builds：对话设计可打印模型 90` · `Nano Banana 3 反推深度图 90` · `80% 提示词，20% 画布微调 100`
 

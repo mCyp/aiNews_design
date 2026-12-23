@@ -725,7 +725,7 @@ MiniMax 与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国
 ## 📤 推送记录
 
 **推送时间**：2026-12-23 08:55 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`dd7e4f0` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-23.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -733,7 +733,7 @@ MiniMax 与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国
 
 📅 AI 设计日报 · 2026-12-23
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `dd7e4f0`）
 
 🌟 要闻提示：`OpenAI 发布 Voyager 首个模型 GPT-Ada 40` · `Perplexity 上线模型训练队友 90` · `Behance 插画师用 PS 演绎歌剧情绪 100`
 
@@ -749,4 +749,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-23.md | sections=官方动态(45) 设计工具(10) AI绘图模型(9) 设计技巧(10) 行业动态(3) | total=77 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-23.md
+[step 4 done] aiNews_design/design-daily-2026-12-23.md | sections=官方动态(45) 设计工具(10) AI绘图模型(9) 设计技巧(10) 行业动态(3) | total=77 | commit=dd7e4f0 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-23.md

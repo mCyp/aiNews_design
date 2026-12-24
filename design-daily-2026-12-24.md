@@ -491,7 +491,7 @@ JFrog 披露代号 LeaderboardCoup 的供应链攻击：攻击者向 Vercel 旗�
 ## 📤 推送记录
 
 **推送时间**：2026-12-24 08:51 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`ed880d2` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-24.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -499,7 +499,7 @@ JFrog 披露代号 LeaderboardCoup 的供应链攻击：攻击者向 Vercel 旗�
 
 📅 AI 设计日报 · 2026-12-24
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `ed880d2`）
 
 🌟 要闻提示：`Lovart 上线 Ideogram 4.6 拆图层 90` · `Gamma 12 月更新：品牌导入与 Skills 100` · `Sam Altman：AI 已超越人类，呼吁政府介入 100`
 
@@ -515,4 +515,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-24.md | sections=官方动态(24) 设计工具(10) AI绘图模型(3) 设计技巧(10) 行业动态(3) | total=50 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-24.md
+[step 4 done] aiNews_design/design-daily-2026-12-24.md | sections=官方动态(24) 设计工具(10) AI绘图模型(3) 设计技巧(10) 行业动态(3) | total=50 | commit=ed880d2 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-24.md

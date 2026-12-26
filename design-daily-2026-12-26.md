@@ -313,7 +313,7 @@ UX Collective 谈 2027 年如何继续做内容并活下来，给内容创作者
 ## 📤 推送记录
 
 **推送时间**：2026-12-26 08:50 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`1ea2d53` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-26.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -321,7 +321,7 @@ UX Collective 谈 2027 年如何继续做内容并活下来，给内容创作者
 
 📅 AI 设计日报 · 2026-12-26
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `1ea2d53`）
 
 🌟 要闻提示：`PixVerse V7 可一次生成 60 秒视频 40` · `Luma Build 动效工作台开放测试 50` · `Opus 5.6 三天做出等距 ARPG 90`
 
@@ -337,4 +337,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-26.md | sections=官方动态(3) 设计工具(10) AI绘图模型(8) 设计技巧(7) 行业动态(3) | total=31 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-26.md
+[step 4 done] aiNews_design/design-daily-2026-12-26.md | sections=官方动态(3) 设计工具(10) AI绘图模型(8) 设计技巧(7) 行业动态(3) | total=31 | commit=1ea2d53 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-26.md

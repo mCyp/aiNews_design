@@ -230,7 +230,7 @@ Adham Dannaway 整理了一份传奇设计师故事合集，讲的是塑造了�
 ## 📤 推送记录
 
 **推送时间**：2026-12-27 08:51 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`36fe729` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-27.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -238,7 +238,7 @@ Adham Dannaway 整理了一份传奇设计师故事合集，讲的是塑造了�
 
 📅 AI 设计日报 · 2026-12-27
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `36fe729`）
 
 🌟 要闻提示：`OpenRouter 上线混元 HY 3D 3.6 50` · `Tripo Studio 上线 H3.5 模型 50` · `YouArt 联动 Blender 加速 3D 渲染 80`
 
@@ -254,4 +254,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-27.md | sections=官方动态(2) 设计工具(6) AI绘图模型(3) 设计技巧(7) 行业动态(3) | total=21 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-27.md
+[step 4 done] aiNews_design/design-daily-2026-12-27.md | sections=官方动态(2) 设计工具(6) AI绘图模型(3) 设计技巧(7) 行业动态(3) | total=21 | commit=36fe729 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-27.md

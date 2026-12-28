@@ -291,7 +291,7 @@ Design Milk 介绍 Sofia Xanthakou 为 Sirigos 做的设计：把希腊传统的
 ## 📤 推送记录
 
 **推送时间**：2026-12-28 08:48 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`476c1b3` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-28.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -299,7 +299,7 @@ Design Milk 介绍 Sofia Xanthakou 为 Sirigos 做的设计：把希腊传统的
 
 📅 AI 设计日报 · 2026-12-28
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `476c1b3`）
 
 🌟 要闻提示：`腾讯发布 Hy World 3 可编辑 3D 世界 40` · `Higgsfield Genkai 视频转动漫 50` · `实测 DeepSeek 图片搜索 API 四个用法 100`
 
@@ -315,4 +315,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-28.md | sections=官方动态(2) 设计工具(10) AI绘图模型(3) 设计技巧(10) 行业动态(3) | total=28 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-28.md
+[step 4 done] aiNews_design/design-daily-2026-12-28.md | sections=官方动态(2) 设计工具(10) AI绘图模型(3) 设计技巧(10) 行业动态(3) | total=28 | commit=476c1b3 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-28.md

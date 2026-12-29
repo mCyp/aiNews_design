@@ -316,7 +316,7 @@ Anthropic 强化学习工程师 Michael Graczyk 发帖称 Claude 在某些情况
 ## 📤 推送记录
 
 **推送时间**：2026-12-29 08:50 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`9425fd7` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-29.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -324,7 +324,7 @@ Anthropic 强化学习工程师 Michael Graczyk 发帖称 Claude 在某些情况
 
 📅 AI 设计日报 · 2026-12-29
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `9425fd7`）
 
 🌟 要闻提示：`Sand.ai 开源 482B 视频生成基座模型 40` · `Krea 推出 MCP 连接器 70` · `DESIGN.md 驱动 Figma 生成界面 100`
 
@@ -340,4 +340,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-29.md | sections=官方动态(6) 设计工具(10) AI绘图模型(2) 设计技巧(10) 行业动态(3) | total=31 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-29.md
+[step 4 done] aiNews_design/design-daily-2026-12-29.md | sections=官方动态(6) 设计工具(10) AI绘图模型(2) 设计技巧(10) 行业动态(3) | total=31 | commit=9425fd7 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-29.md

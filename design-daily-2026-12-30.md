@@ -322,7 +322,7 @@ Luma Labs 放出 Luma Build 预告片，产品进入 beta 测试，可直接在�
 ## 📤 推送记录
 
 **推送时间**：2026-12-30 08:48 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`1af666b` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-30.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -330,7 +330,7 @@ Luma Labs 放出 Luma Build 预告片，产品进入 beta 测试，可直接在�
 
 📅 AI 设计日报 · 2026-12-30
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `1af666b`）
 
 🌟 要闻提示：`字节发布 SeedWorld 世界模型 40` · `Antigravity 上线交互式 MCP Apps 70` · `Claude Code 遵守 Figma 设计系统 100`
 
@@ -346,4 +346,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-30.md | sections=官方动态(5) 设计工具(10) AI绘图模型(4) 设计技巧(10) 行业动态(3) | total=32 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-30.md
+[step 4 done] aiNews_design/design-daily-2026-12-30.md | sections=官方动态(5) 设计工具(10) AI绘图模型(4) 设计技巧(10) 行业动态(3) | total=32 | commit=1af666b | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-30.md

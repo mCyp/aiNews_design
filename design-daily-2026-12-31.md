@@ -267,7 +267,7 @@ Super Agent 批量出参考图，画布圈选加语音定位改画面，Cinemap 
 ## 📤 推送记录
 
 **推送时间**：2026-12-31 08:50 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`4edcc93` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-31.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -275,7 +275,7 @@ Super Agent 批量出参考图，画布圈选加语音定位改画面，Cinemap 
 
 📅 AI 设计日报 · 2026-12-31
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `4edcc93`）
 
 🌟 要闻提示：`阿里发布 Qwen-Image-3.5 生图编辑模型 90` · `PixVerse 在 ChatGPT 推出电影模式 50` · `Agentic AI 与 Figma 设计系统指南 100`
 
@@ -291,4 +291,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2026-12-31.md | sections=官方动态(3) 设计工具(10) AI绘图模型(1) 设计技巧(10) 行业动态(1) | total=25 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-31.md
+[step 4 done] aiNews_design/design-daily-2026-12-31.md | sections=官方动态(3) 设计工具(10) AI绘图模型(1) 设计技巧(10) 行业动态(1) | total=25 | commit=4edcc93 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2026-12-31.md

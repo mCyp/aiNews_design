@@ -240,7 +240,7 @@ Noah Levin 说，一个看起来很离谱的提示词意外地大幅提升了整
 ## 📤 推送记录
 
 **推送时间**：2027-01-01 08:51 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`3b487e5` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2027-01-01.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -248,7 +248,7 @@ Noah Levin 说，一个看起来很离谱的提示词意外地大幅提升了整
 
 📅 AI 设计日报 · 2027-01-01
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `3b487e5`）
 
 🌟 要闻提示：`xAI 以 beta 形式发布 Grok 5 40` · `Figma 把设计系统技术债变成公共问题 100` · `独立做网站的 5 个开源项目 100`
 
@@ -264,4 +264,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2027-01-01.md | sections=官方动态(3) 设计工具(4) AI绘图模型(3) 设计技巧(10) 行业动态(1) | total=21 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2027-01-01.md
+[step 4 done] aiNews_design/design-daily-2027-01-01.md | sections=官方动态(3) 设计工具(4) AI绘图模型(3) 设计技巧(10) 行业动态(1) | total=21 | commit=3b487e5 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2027-01-01.md

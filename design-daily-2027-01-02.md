@@ -243,7 +243,7 @@ Noah Levin 对现有应用图标提出修改意见：红色结构在当前版本
 ## 📤 推送记录
 
 **推送时间**：2027-01-02 08:49 +0800
-**Commit**：`{CONTENT_HASH}` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
+**Commit**：`f907dd8` 已 git commit 并推送到 `aiNews_design` 仓库 origin/main
 **远程地址**：https://github.com/mCyp/aiNews_design/blob/main/design-daily-2027-01-02.md
 **格式**：飞书简要（要闻提示 top 3 + 5 个版块 top 3 + push 状态 + 远程地址）
 
@@ -251,7 +251,7 @@ Noah Levin 对现有应用图标提出修改意见：红色结构在当前版本
 
 📅 AI 设计日报 · 2027-01-02
 
-Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
+Push 状态：✅ 已提交并推送到 origin/main（commit `f907dd8`）
 
 🌟 要闻提示：`Blender 开源渲染引擎 Tambora 登场 50` · `Vibe Coding 提示词：让 AI 少替你做设计决定 100` · `8 个设计参考站：版式、组件、配色、动效 100`
 
@@ -267,4 +267,4 @@ Push 状态：✅ 已提交并推送到 origin/main（commit `{CONTENT_HASH}`）
 
 ---
 
-[step 4 done] aiNews_design/design-daily-2027-01-02.md | sections=官方动态(4) 设计工具(8) AI绘图模型(0) 设计技巧(8) 行业动态(1) | total=21 | commit={CONTENT_HASH} | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2027-01-02.md
+[step 4 done] aiNews_design/design-daily-2027-01-02.md | sections=官方动态(4) 设计工具(8) AI绘图模型(0) 设计技巧(8) 行业动态(1) | total=21 | commit=f907dd8 | head={PUSH_HEAD} | push=origin/main | feishu=sent | url=https://github.com/mCyp/aiNews_design/blob/main/design-daily-2027-01-02.md
